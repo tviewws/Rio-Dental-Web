@@ -1,0 +1,692 @@
+{
+  "notice": "Source-backed, patient-facing educational descriptions for Rio Dental service detail pages. General information only; not clinical advice. Clinic should review copy before publication.",
+  "source": "Research batch eb7f694bab41, completed 2026-11-18; original output retained in the Manus job record.",
+  "items": [
+    {
+      "id": "dental-consultation",
+      "name": "Dental consultation"
+    },
+    {
+      "id": "digital-dentistry-consultation",
+      "name": "Digital dentistry consultation"
+    },
+    {
+      "id": "digital-periapical-xray",
+      "name": "Digital periapical X-ray"
+    },
+    {
+      "id": "panoramic-xray",
+      "name": "2D panoramic X-ray"
+    },
+    {
+      "id": "lateral-cephalometric-xray",
+      "name": "Lateral cephalometric X-ray"
+    },
+    {
+      "id": "cbct",
+      "name": "Cone beam computed tomography (CBCT)"
+    },
+    {
+      "id": "teeth-cleaning",
+      "name": "Teeth cleaning"
+    },
+    {
+      "id": "scaling-polishing",
+      "name": "Scaling and polishing"
+    },
+    {
+      "id": "tooth-filling",
+      "name": "Tooth filling"
+    },
+    {
+      "id": "tooth-extraction",
+      "name": "Tooth extraction"
+    },
+    {
+      "id": "wisdom-tooth-removal",
+      "name": "Surgical wisdom tooth removal"
+    },
+    {
+      "id": "children-cleaning-prophylaxis",
+      "name": "Children’s cleaning and prophylaxis"
+    },
+    {
+      "id": "primary-tooth-extraction",
+      "name": "Primary tooth extraction"
+    },
+    {
+      "id": "fluoride-treatment",
+      "name": "Fluoride treatment"
+    },
+    {
+      "id": "dental-sealants",
+      "name": "Dental sealants"
+    },
+    {
+      "id": "pediatric-filling",
+      "name": "Children’s tooth filling"
+    },
+    {
+      "id": "pulpotomy",
+      "name": "Pulpotomy (baby tooth pulp treatment)"
+    },
+    {
+      "id": "early-interceptive-dentistry",
+      "name": "Early interceptive dentistry"
+    },
+    {
+      "id": "space-maintainers",
+      "name": "Space maintainers"
+    },
+    {
+      "id": "stainless-steel-crowns",
+      "name": "Stainless steel pediatric crowns"
+    },
+    {
+      "id": "myo-braces",
+      "name": "Myo braces / myofunctional appliances"
+    },
+    {
+      "id": "orthodontic-interceptive-appliances",
+      "name": "Orthodontic interceptive appliances"
+    },
+    {
+      "id": "traditional-braces",
+      "name": "Conventional / traditional braces"
+    },
+    {
+      "id": "clear-aligners",
+      "name": "Clear aligners"
+    },
+    {
+      "id": "root-canal",
+      "name": "Root canal treatment"
+    },
+    {
+      "id": "dental-crowns",
+      "name": "Dental crowns"
+    },
+    {
+      "id": "dental-bridges",
+      "name": "Dental bridges"
+    },
+    {
+      "id": "dental-implants",
+      "name": "Dental implants"
+    },
+    {
+      "id": "veneers",
+      "name": "Dental veneers"
+    },
+    {
+      "id": "teeth-whitening",
+      "name": "Teeth whitening / bleaching"
+    },
+    {
+      "id": "root-planing",
+      "name": "Root planing / deep cleaning"
+    },
+    {
+      "id": "pocket-reduction-surgery",
+      "name": "Pocket reduction surgery"
+    },
+    {
+      "id": "gum-grafting",
+      "name": "Gum grafting for gum recession"
+    },
+    {
+      "id": "crown-lengthening",
+      "name": "Crown lengthening"
+    },
+    {
+      "id": "bone-grafting",
+      "name": "Dental bone grafting"
+    },
+    {
+      "id": "emergency-dental-services",
+      "name": "Emergency dental services"
+    }
+  ],
+  "results": [
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "What is appropriate depends on your individual oral health and circumstances. Your dentist can explain their assessment and the options available.",
+        "howItWorks": "The visit generally involves a conversation about your concerns and health history, followed by an assessment suited to your needs. The dentist explains their findings and discusses possible options with you.",
+        "id": "dental-consultation",
+        "sourceTitle": "Dental check-ups",
+        "sourceUrl": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-check-ups/",
+        "summary": "A dental consultation is an opportunity to discuss your oral health and understand possible next steps.",
+        "title": "Dental Consultation",
+        "whatItIs": "The dentist listens to your concerns and reviews relevant dental and general health information. They may examine your teeth, gums and mouth to assess your oral health and consider whether further assessment or care may be useful.",
+        "whatToExpect": "You can share questions or concerns and talk about any changes in your teeth, mouth or gums. An examination may be part of the consultation, depending on your needs."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Digital approaches may not be needed or suitable for every person or concern. Suitability and diagnosis depend on an individual assessment, and the dentist will explain the options.",
+        "howItWorks": "The dentist discusses your concerns and assesses what information is needed. If appropriate, digital images or scans may be used and reviewed to support the discussion and planning.",
+        "id": "digital-dentistry-consultation",
+        "sourceTitle": "What makes digital dentistry different for patients?",
+        "sourceUrl": "https://www.vcuhealth.org/news/what-makes-digital-dentistry-different-for-patients/",
+        "summary": "A consultation to discuss how digital approaches may support understanding and planning dental care.",
+        "title": "Digital Dentistry Consultation",
+        "whatItIs": "Digital dentistry uses digital images or scans and computer software to help dental professionals examine the mouth and plan some types of care. These tools can also help explain dental findings using visual information.",
+        "whatToExpect": "You can ask questions and discuss what the assessment shows and what options may be relevant. The dentist will explain any proposed next steps in terms you can understand."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether an X-ray is suitable depends on your individual needs and clinical assessment. Your dentist can explain why it may be useful and discuss options with you.",
+        "howItWorks": "A digital sensor is positioned near the tooth, and X-rays are directed at the area to create an image. The dentist reviews the image alongside your examination and other relevant information.",
+        "id": "digital-periapical-xray",
+        "sourceTitle": "X-Rays/Radiographs",
+        "sourceUrl": "https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs",
+        "summary": "A focused dental X-ray that helps the dentist see a tooth from crown to root and the nearby bone.",
+        "title": "Digital Periapical X-ray",
+        "whatItIs": "A periapical X-ray is a small dental image showing the full length of one or a few teeth, including their roots and surrounding bone. It can help the dentist assess areas that are not fully visible during an examination.",
+        "whatToExpect": "You may be asked to keep still while the sensor is positioned in your mouth and the image is taken. Your dentist can explain what the image shows."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether this image is suitable depends on your individual needs and the information your dentist is seeking. Your dentist can explain the options; tell them if you may be pregnant.",
+        "howItWorks": "The X-ray unit moves in an arc around your head while a detector records the image. Unlike small X-rays taken inside the mouth, the detector stays outside it.",
+        "id": "panoramic-xray",
+        "sourceTitle": "Panoramic Dental X-ray",
+        "sourceUrl": "https://www.radiologyinfo.org/en/info/panoramic-xray",
+        "summary": "A panoramic X-ray creates one broad, two-dimensional image of your teeth and jaws to help your dentist assess your oral health.",
+        "title": "2D Panoramic X-ray",
+        "whatItIs": "This dental X-ray shows the upper and lower teeth, jawbones and nearby structures in a single image. It can help the dentist assess areas such as tooth position and jawbone conditions, and plan care when needed.",
+        "whatToExpect": "You will be positioned so the image can be captured, and asked to keep still briefly. The examination uses X-rays, which involve a small amount of radiation."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether this X-ray is useful depends on your individual assessment and the clinical question. Your dentist will explain the reasons for it and discuss suitable options.",
+        "howItWorks": "The image is taken with your head positioned to provide a consistent side view. A dental professional reviews it alongside your examination to help with diagnosis and planning.",
+        "id": "lateral-cephalometric-xray",
+        "sourceTitle": "A Beginners Guide to Lateral Cephalometric Radiographs",
+        "sourceUrl": "https://www.dentalprotection.org/uk/articles/a-beginners-guide-to-lateral-cephalometric-radiographs",
+        "summary": "A side-view head X-ray that helps assess how the teeth and jaws relate to one another.",
+        "title": "Lateral Cephalometric X-ray",
+        "whatItIs": "A lateral cephalometric X-ray (lateral ceph) is an image of the head taken from the side. It can support orthodontic assessment by showing the relationships between the upper and lower jaws and teeth.",
+        "whatToExpect": "You will be asked to keep still while the image is taken. Your dental team can explain the process and answer questions beforehand."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "CBCT is not a routine scan and is used when clinically indicated, since it involves more radiation than regular dental X-rays. Suitability depends on your individual needs; your dentist will explain the reasons and available options, and tell them if you may be pregnant.",
+        "howItWorks": "The X-ray source moves around your head and captures images from different angles. A computer combines them into a 3D image for the dental team to review.",
+        "id": "cbct",
+        "sourceTitle": "Dental Cone Beam CT",
+        "sourceUrl": "https://www.radiologyinfo.org/en/info/dentalconect",
+        "summary": "CBCT is a 3D dental scan used when ordinary dental or facial X-rays do not provide enough information.",
+        "title": "3D Dental Scan (CBCT)",
+        "whatItIs": "Cone beam computed tomography (CBCT) uses X-rays to create detailed three-dimensional images of teeth, jawbone and nearby structures. These images can help a dentist assess an area or plan care more precisely.",
+        "whatToExpect": "You will be positioned for the scan and asked to keep still while images are taken. The scan itself does not involve injections; your dentist can explain what to expect for your situation."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "The type of cleaning that may suit you depends on an assessment of your teeth and gums. Your dentist will explain the findings and available options.",
+        "howItWorks": "The dental professional examines your teeth and gums and removes plaque and tartar from tooth surfaces. The approach depends on what they find, including whether cleaning is needed below the gumline.",
+        "id": "teeth-cleaning",
+        "sourceTitle": "Scaling and Root Planing for Gum Disease | MouthHealthy - Oral Health Information from the ADA",
+        "sourceUrl": "https://www.ada.org/sitecore/content/ADA-Organization/ADA/MouthHealthy/home/all-topics-a-z/scaling-and-root-planing",
+        "summary": "Professional teeth cleaning helps remove plaque and hardened deposits that everyday brushing may leave behind.",
+        "title": "Teeth Cleaning",
+        "whatItIs": "A dental professional cleans the surfaces of your teeth to help maintain oral health. Removing plaque and tartar can also help manage gum problems; deeper cleaning below the gumline may be considered when gum disease is present.",
+        "whatToExpect": "Your dentist or dental professional can explain the cleaning process and what is appropriate for you. The steps may vary according to your oral health needs."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether and how cleaning is suitable depends on your individual oral health. The dentist can explain their findings and discuss appropriate options with you.",
+        "howItWorks": "The dental professional uses instruments to loosen and remove deposits from the teeth, then polishes the tooth surfaces. The approach can vary according to what they find during an examination.",
+        "id": "scaling-polishing",
+        "sourceTitle": "Dental care - adult",
+        "sourceUrl": "https://medlineplus.gov/ency/article/001957.htm",
+        "summary": "A professional teeth cleaning that removes plaque and hardened deposits from tooth surfaces.",
+        "title": "Scaling and Polishing",
+        "whatItIs": "Scaling and polishing is a professional cleaning carried out by a dentist or dental hygienist. It helps remove plaque and tartar that can remain on teeth, including in areas that are difficult to clean at home.",
+        "whatToExpect": "You can expect a dental professional to assess your teeth and gums and explain the cleaning. They will remove deposits from the teeth and polish them; let them know if you have concerns or discomfort during the visit."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "The right approach depends on the tooth and the extent of damage; a larger or badly broken-down tooth may need a different repair. Your dentist will assess your tooth and explain suitable options.",
+        "howItWorks": "The dentist removes decayed tooth tissue and fills the space with a suitable material. Options can include tooth-coloured composite or silver-coloured amalgam.",
+        "id": "tooth-filling",
+        "sourceTitle": "Dental Fillings",
+        "sourceUrl": "https://www.nidcr.nih.gov/health-info/dental-fillings",
+        "summary": "A filling repairs a cavity by replacing decayed tooth tissue with a filling material.",
+        "title": "Tooth Fillings",
+        "whatItIs": "A filling treats a small hole, or cavity, in a tooth. It restores the space left after decay is removed and helps repair the tooth.",
+        "whatToExpect": "The dentist examines the tooth and explains the proposed treatment and filling options. If a filling is suitable, the decayed tissue is removed and the space is filled."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether extraction is suitable depends on your individual dental assessment. Your dentist will discuss the reason for it and explain any options relevant to your situation.",
+        "howItWorks": "The dentist assesses the tooth and surrounding area, then explains the planned procedure and options. In general, the tooth is carefully loosened and removed from its socket.",
+        "id": "tooth-extraction",
+        "sourceTitle": "Dental surgery and recovery",
+        "sourceUrl": "https://www.guysandstthomas.nhs.uk/health-information/dental-surgery-and-recovery",
+        "summary": "Tooth extraction is the removal of a tooth when a dentist determines it is needed for your oral health.",
+        "title": "Tooth Extraction",
+        "whatItIs": "A dentist may recommend removing a tooth if it is damaged, affected by disease, or causing another dental concern. The aim is to address the problem when keeping the tooth is not considered suitable.",
+        "whatToExpect": "The dentist will explain what to expect before the procedure. Some soreness, swelling or bleeding can occur afterward, and experiences vary."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether removal is suitable depends on your teeth, symptoms and examination. Your dentist will discuss the findings and options with you.",
+        "howItWorks": "Depending on the tooth’s position, a dentist or oral surgeon may make a small opening in the gum to reach it. The tooth may be removed whole or in smaller pieces, and the gum may be stitched if needed.",
+        "id": "wisdom-tooth-removal",
+        "sourceTitle": "Wisdom tooth removal",
+        "sourceUrl": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/",
+        "summary": "Surgical wisdom tooth removal takes out a wisdom tooth that is causing problems or cannot come through fully.",
+        "title": "Surgical Wisdom Tooth Removal",
+        "whatItIs": "Wisdom teeth are the last teeth at the back of the mouth. If one is partly covered by gum or blocked from coming through, it may contribute to pain, swelling, infection or other dental problems. Removal may be considered when a wisdom tooth is causing problems.",
+        "whatToExpect": "The dentist examines the tooth and explains the planned steps before treatment. After removal, some soreness or swelling can occur as the area heals; you will be given guidance relevant to your procedure."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "The dentist assesses each child’s oral health and suitability for care, and explains appropriate options with the family.",
+        "howItWorks": "The dental team checks the child’s mouth and cleans the tooth surfaces, choosing an approach suited to the child’s needs. Polishing or removal of hardened deposits may be included when appropriate.",
+        "id": "children-cleaning-prophylaxis",
+        "sourceTitle": "Preventive Care | Children's Dental Health | Pediatric Health Library",
+        "sourceUrl": "https://www.chkd.org/patient-family-resources/health-library/childrens-health-wellness/pediatric-dentistry-preventive-care/",
+        "summary": "A children’s dental cleaning helps remove plaque and buildup as part of caring for a child’s teeth and gums.",
+        "title": "Children’s Dental Cleaning",
+        "whatItIs": "Also called prophylaxis, a professional cleaning removes plaque and may remove stains or hardened deposits from teeth. It supports oral health alongside regular brushing and care at home.",
+        "whatToExpect": "The team can explain each step in child-friendly language and help the child become comfortable with the visit. What is included can vary from child to child."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether a baby tooth should be removed depends on an individual dental assessment. The dentist will explain suitable options and answer questions before treatment.",
+        "howItWorks": "The dentist examines the tooth and discusses whether removal is suitable. If extraction is chosen, the tooth is loosened and removed; the approach depends on the tooth and the child's needs.",
+        "id": "primary-tooth-extraction",
+        "sourceTitle": "Extractions (removal) of baby teeth",
+        "sourceUrl": "https://www.health.qld.gov.au/__data/assets/pdf_file/0026/364652/dental_07.pdf",
+        "summary": "Removal of a baby tooth may be considered when it is too damaged to be treated another way.",
+        "title": "Primary Tooth Extraction",
+        "whatItIs": "Primary tooth extraction means taking out a baby tooth. A dentist may consider it when a tooth has been badly damaged by decay, infection or an injury.",
+        "whatToExpect": "The dentist will explain the planned steps and what the child may feel. The experience and healing can vary from child to child."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether fluoride treatment is suitable depends on your individual teeth and oral-health needs. Your dentist can assess this and explain the options.",
+        "howItWorks": "The varnish is painted onto the teeth, keeping fluoride in contact with their surfaces. It can be used on baby teeth and adult teeth.",
+        "id": "fluoride-treatment",
+        "sourceTitle": "Fluoride",
+        "sourceUrl": "https://www.nhsinform.scot/tests-and-treatments/dental-treatments/fluoride/",
+        "summary": "Fluoride treatment adds extra protection to teeth and can help prevent tooth decay.",
+        "title": "Fluoride Treatment",
+        "whatItIs": "It is a preventive dental treatment in which fluoride varnish is applied to tooth surfaces. Fluoride can strengthen enamel and help slow the development of decay.",
+        "whatToExpect": "The dentist will discuss the treatment and apply the varnish to the teeth if appropriate. The process is intended to provide extra support against decay."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on the individual tooth and oral health, so the dentist will assess your needs and explain suitable options.",
+        "howItWorks": "A dental professional cleans and dries the tooth, then paints on the sealant. The material may be set with a light or allowed to harden on its own.",
+        "id": "dental-sealants",
+        "sourceTitle": "About Dental Sealants | Oral Health",
+        "sourceUrl": "https://www.cdc.gov/oral-health/prevention/about-dental-sealants.html",
+        "summary": "Dental sealants are thin protective coatings placed on the chewing surfaces of back teeth to help prevent cavities.",
+        "title": "Dental Sealants",
+        "whatItIs": "The coating forms a barrier over the grooves where food and germs can collect. Sealants are often used on molars and may be suitable for children or adults, depending on their teeth.",
+        "whatToExpect": "The dentist will examine the tooth and explain the steps before applying a sealant if appropriate. The coating is placed on the tooth’s chewing surface."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "A filling may not be suitable for every tooth or every stage of decay. The dentist will assess your child and explain appropriate options.",
+        "howItWorks": "The dentist assesses the tooth and, when a filling is suitable, removes the decayed part and places filling material in the space. The approach depends on the tooth and how much decay is present.",
+        "id": "pediatric-filling",
+        "sourceTitle": "Dental decay treatment for children - Overview",
+        "sourceUrl": "https://www.guysandstthomas.nhs.uk/health-information/dental-decay-treatment-children",
+        "summary": "A filling can help repair a child’s tooth affected by decay and protect it from further damage.",
+        "title": "Children’s Tooth Filling",
+        "whatItIs": "A children’s tooth filling treats a small cavity by replacing the decayed area with filling material. It helps protect the tooth and restore its shape.",
+        "whatToExpect": "The dentist will examine your child’s tooth and explain the proposed care. The steps may vary depending on the extent of the decay and your child’s needs."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether a pulpotomy is suitable depends on an individual dental assessment. The dentist will explain the findings and discuss appropriate options with you.",
+        "howItWorks": "The dentist accesses the pulp through the top of the tooth and removes the affected tissue. A protective medicated material is placed, and the tooth is sealed; a restoration may also be needed.",
+        "id": "pulpotomy",
+        "sourceTitle": "Pulpotomy: Procedure & Recovery",
+        "sourceUrl": "https://my.clevelandclinic.org/health/procedures/pulpotomy",
+        "summary": "A pulpotomy treats unhealthy pulp in the crown of a baby tooth while keeping its root in place.",
+        "title": "Pulpotomy (Baby Tooth Pulp Treatment)",
+        "whatItIs": "Tooth pulp is the soft tissue inside a tooth. When deep decay or injury affects the pulp in the top part of a baby tooth, a pulpotomy removes the unhealthy portion and aims to preserve the tooth and its root.",
+        "whatToExpect": "The dentist will explain the steps for your child and discuss what care the tooth may need afterward. The approach can vary depending on the tooth and the child’s needs."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on the child’s individual development and dental findings, and the dentist will explain the options and their purpose.",
+        "howItWorks": "The dentist assesses how the teeth meet and how they are developing. If early care may be useful, the approach is chosen to address the specific concern and may involve an orthodontic appliance.",
+        "id": "early-interceptive-dentistry",
+        "sourceTitle": "Very early orthodontic treatment: when, why and how?",
+        "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9191856/",
+        "summary": "Early interceptive dentistry can address some developing tooth or bite concerns while a child is still growing.",
+        "title": "Early Interceptive Dentistry",
+        "whatItIs": "It is an early stage of orthodontic care intended to guide the development of teeth and jaws. It may be considered for certain bite or spacing concerns, but not every child needs early treatment.",
+        "whatToExpect": "The dentist will examine the child’s teeth and bite and discuss what they find. They will explain whether early treatment or monitoring is appropriate and what options are available."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether a space maintainer is suitable depends on the individual child and dental development. The dentist will explain the assessment and options.",
+        "howItWorks": "The appliance holds the space open while the permanent tooth develops and moves into the mouth. The dentist selects an approach based on which tooth was lost and the child’s dental development.",
+        "id": "space-maintainers",
+        "sourceTitle": "Space Maintainers | MouthHealthy - Oral Health Information from the ADA",
+        "sourceUrl": "https://www.mouthhealthy.org/all-topics-a-z/space-maintainers",
+        "summary": "A space maintainer can hold open the gap left when a baby tooth is lost early, helping preserve room for a permanent tooth.",
+        "title": "Space Maintainers",
+        "whatItIs": "A space maintainer is a dental appliance used when a baby tooth is lost before the permanent tooth is ready to come through. It helps keep nearby teeth from moving into the gap.",
+        "whatToExpect": "The dentist examines the teeth and the space, then explains whether a space maintainer may be helpful. If one is suitable, the dentist discusses the available options with the family."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether a crown is suitable depends on your child's tooth and dental assessment. The dentist will discuss the findings and explain appropriate options with you.",
+        "howItWorks": "The dentist prepares the tooth so the crown can fit over it, then secures the crown in place. The dentist selects a crown size to fit the tooth.",
+        "id": "stainless-steel-crowns",
+        "sourceTitle": "Stainless steel crowns for children",
+        "sourceUrl": "https://www.guysandstthomas.nhs.uk/health-information/stainless-steel-crowns-children",
+        "summary": "Stainless steel crowns cover and help protect some damaged or decayed baby teeth.",
+        "title": "Stainless Steel Crowns for Children",
+        "whatItIs": "A stainless steel crown is a pre-made metal cap fitted over a baby tooth, often a back tooth with a large cavity, damage or a developmental weakness. It covers the tooth and helps preserve it and the space for the adult tooth beneath to come through.",
+        "whatToExpect": "The crown is metallic in appearance and is usually placed on a back tooth. The dentist will explain the steps and what your child can expect during care."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on an individual assessment, including the specific bite or oral-function concern. The dentist will explain the options and answer questions before you decide on care.",
+        "howItWorks": "Appliances vary: some are removable, while others are fixed. Functional designs can hold the lower jaw in a different position to help address certain bite concerns; the approach depends on the appliance and the person’s needs.",
+        "id": "myo-braces",
+        "sourceTitle": "Functional appliances — British Orthodontic Society",
+        "sourceUrl": "https://bos.org.uk/functional-appliances/",
+        "summary": "Myo braces are appliances that may help guide jaw and tooth position while addressing oral muscle patterns.",
+        "title": "Myo Braces (Myofunctional Appliances)",
+        "whatItIs": "Myofunctional appliances are dental devices used in some orthodontic care. Depending on their design, they may help influence how the teeth and jaws meet and support awareness of tongue, lip, or other oral muscle habits.",
+        "whatToExpect": "The dentist will assess your teeth, bite, and relevant oral function, then explain whether an appliance may be suitable. If it is considered, they will discuss how that particular appliance is used and what follow-up may involve."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on each child’s dental development and needs; not every child needs early treatment. The dentist explains the findings and options so you can decide on next steps together.",
+        "howItWorks": "The dentist assesses how the teeth and bite are developing and whether early care may be useful. Depending on the concern, an appliance may guide tooth position or jaw development, or help manage a particular bite issue.",
+        "id": "orthodontic-interceptive-appliances",
+        "sourceTitle": "Early Phase Orthodontic Treatment: What Parents Need to Know",
+        "sourceUrl": "https://www.nationwidechildrens.org/family-resources-education/700childrens/2023/05/early-phase-orthodontic-treatment",
+        "summary": "Early orthodontic appliances may help address selected tooth or bite concerns while a child is still growing.",
+        "title": "Orthodontic Interceptive Appliances",
+        "whatItIs": "Interceptive orthodontic appliances are devices used for some children while baby and adult teeth are present. They are intended to address a specific developing tooth or bite concern, rather than provide full orthodontic treatment for everyone.",
+        "whatToExpect": "The dentist reviews the child’s teeth and bite, then explains whether monitoring or an appliance may be appropriate. If an appliance is considered, its purpose and proposed plan are discussed with you."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on an individual assessment of your teeth and bite. Your dentist will explain whether braces are appropriate and discuss options with you.",
+        "howItWorks": "The wire applies gentle, steady pressure through the brackets to guide teeth gradually. A dental professional checks progress and may adjust the braces during treatment.",
+        "id": "traditional-braces",
+        "sourceTitle": "Braces",
+        "sourceUrl": "https://www.nhs.uk/tests-and-treatments/braces/",
+        "summary": "Traditional braces are fixed appliances that gradually move teeth into a better-aligned position.",
+        "title": "Traditional Braces",
+        "whatItIs": "They use small brackets attached to the teeth and a connecting wire. Braces can help straighten crowded, spaced, or misaligned teeth and improve how the teeth meet.",
+        "whatToExpect": "Braces stay attached to the teeth during treatment, and they may feel unfamiliar at first. Some people experience temporary soreness after fitting or adjustments."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Clear aligners are not suitable for every case, and more complex concerns may need a different approach. A dentist assesses individual suitability and explains the options, benefits and risks.",
+        "howItWorks": "A dentist or orthodontist assesses the teeth and bite and plans the movement. Each tray is designed to move teeth a little at a time, with progress reviewed during treatment.",
+        "id": "clear-aligners",
+        "sourceTitle": "Clear Dental Aligners",
+        "sourceUrl": "https://www.fda.gov/medical-devices/dental-devices/clear-dental-aligners",
+        "summary": "Clear aligners are removable trays that gradually move teeth to improve their position.",
+        "title": "Clear Aligners",
+        "whatItIs": "They are a series of custom-made, clear plastic trays used to address some orthodontic concerns, such as crowded teeth or gaps. They offer an alternative to fixed braces for suitable cases.",
+        "whatToExpect": "You wear the trays as directed and move through the series according to the treatment plan. The dentist checks how treatment is progressing and discusses what to expect at each stage."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether root canal treatment is suitable depends on an individual assessment of the tooth. Your dentist can explain the options and what may be appropriate for you.",
+        "howItWorks": "The dentist accesses the inside of the tooth, removes the affected pulp, then cleans and shapes the root canals. The space is filled and the tooth sealed; a crown may sometimes be needed to protect it.",
+        "id": "root-canal",
+        "sourceTitle": "Root canal treatment",
+        "sourceUrl": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/",
+        "summary": "Root canal treatment cleans and seals the inside of an infected tooth to help preserve it.",
+        "title": "Root Canal Treatment",
+        "whatItIs": "The soft tissue inside a tooth, called the pulp, can become infected or inflamed. Root canal treatment removes this tissue and aims to keep the tooth rather than remove it.",
+        "whatToExpect": "The dentist will assess the tooth and explain the proposed steps. Treatment may take more than one visit, depending on the tooth and its needs."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether a crown is suitable depends on the tooth and your individual needs. The dentist will assess the tooth and explain the options with you.",
+        "howItWorks": "The dentist shapes the tooth so the crown can fit over it. Crowns may be made from materials such as metal, ceramic or porcelain fused to metal.",
+        "id": "dental-crowns",
+        "sourceTitle": "Dental treatments",
+        "sourceUrl": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+        "summary": "A dental crown covers a tooth to help restore its shape or appearance.",
+        "title": "Dental Crowns",
+        "whatItIs": "A crown is a cap that covers a natural tooth. It may be used when a tooth is broken, decayed or damaged, or to improve its appearance.",
+        "whatToExpect": "A crown may take time to prepare, and a temporary crown may be used while the permanent one is being made. Your dentist can explain the steps for your care."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "A bridge may not suit everyone; suitability depends on your teeth and oral health. Your dentist will assess your needs and explain appropriate options.",
+        "howItWorks": "The dentist assesses the gap and the teeth around it. An impression of the surrounding teeth is used to make a bridge that they can support.",
+        "id": "dental-bridges",
+        "sourceTitle": "Dental treatments",
+        "sourceUrl": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+        "summary": "A dental bridge is a fixed way to replace one or more missing teeth.",
+        "title": "Dental Bridges",
+        "whatItIs": "A bridge fills a gap left by missing teeth with a replacement tooth or teeth. It is supported by nearby teeth and stays in the mouth, unlike removable dentures.",
+        "whatToExpect": "Your dentist will discuss the process and explain what is involved for your individual situation. The bridge is fixed in place once prepared."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on your individual dental health and needs. Your dentist will assess your situation and explain suitable options.",
+        "howItWorks": "The implant is placed in the jawbone and used to support a crown, bridge or denture. The replacement part is made to fit your mouth and other teeth.",
+        "id": "dental-implants",
+        "sourceTitle": "Dental treatments",
+        "sourceUrl": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/dental-treatments/",
+        "summary": "Dental implants are fixed supports used to replace missing teeth with a crown, bridge or denture.",
+        "title": "Dental Implants",
+        "whatItIs": "An implant is a small screw, commonly made of titanium, placed in the jawbone to act as a replacement tooth root. It can support a replacement for one or more missing teeth.",
+        "whatToExpect": "Your dentist will discuss the process and the replacement option suited to your needs. The implant and replacement tooth may involve more than one visit, as the replacement part needs to be prepared to fit your mouth."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Veneers are not reversible when enamel is removed, and they may not suit everyone. Your dentist will assess your oral health and explain suitability, benefits and other options before treatment.",
+        "howItWorks": "Veneers may be made from porcelain or tooth-coloured composite, and the steps differ by type. Depending on the option, the tooth may be prepared and a small amount of enamel removed before the veneer is shaped or fitted and bonded in place.",
+        "id": "veneers",
+        "sourceTitle": "Veneers | MouthHealthy - Oral Health Information from the ADA",
+        "sourceUrl": "https://www.mouthhealthy.org/all-topics-a-z/veneers",
+        "summary": "Dental veneers are thin coverings that can improve the appearance of selected teeth.",
+        "title": "Dental Veneers",
+        "whatItIs": "A veneer is a custom-made covering bonded to the front of a tooth. It may help mask chips, stains, uneven shapes or gaps.",
+        "whatToExpect": "The dentist will examine your teeth and discuss the appearance you hope to achieve and the available options. The process and number of visits depend on the type of veneer and your individual plan."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whitening is not suitable for everyone and only lightens natural teeth, not crowns or dentures. The dentist assesses individual suitability and explains the available options.",
+        "howItWorks": "The gel contains a bleaching ingredient that lightens tooth colour. A dental professional assesses the teeth and gums and explains the approach and use that may be suitable.",
+        "id": "teeth-whitening",
+        "sourceTitle": "Teeth whitening",
+        "sourceUrl": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/",
+        "summary": "Professional teeth whitening can help lighten stains and brighten the natural teeth.",
+        "title": "Teeth whitening",
+        "whatItIs": "Teeth whitening, also called bleaching, uses a whitening gel to lighten the colour of natural teeth. People may consider it when teeth have become stained or darker over time.",
+        "whatToExpect": "The process and how long it takes vary depending on the approach chosen. Some people experience temporary tooth sensitivity or gum soreness."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether deep cleaning is suitable depends on an examination of your gums and teeth. Your dentist can explain the findings and discuss appropriate options with you.",
+        "howItWorks": "The dentist cleans plaque and tartar from above and below the gumline, including down into the pockets around teeth. The root surfaces are then smoothed to help the gums reattach more closely to the teeth.",
+        "id": "root-planing",
+        "sourceTitle": "Scaling and Root Planing for Gum Disease | MouthHealthy - Oral Health Information from the ADA",
+        "sourceUrl": "https://www.ada.org/sitecore/content/ADA-Organization/ADA/MouthHealthy/home/all-topics-a-z/scaling-and-root-planing",
+        "summary": "Root planing is a deep cleaning used to treat gum disease by cleaning beneath the gumline.",
+        "title": "Root Planing (Deep Cleaning)",
+        "whatItIs": "When plaque and hardened deposits build up below the gumline, they can contribute to gum inflammation and deeper pockets around teeth. Root planing is part of a treatment that removes these deposits and smooths the tooth roots.",
+        "whatToExpect": "Treatment may take more than one visit. Some people have temporary soreness, gum tenderness or tooth sensitivity afterward."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on an individual assessment of gum health and pocket depth. Your dentist will discuss the findings and explain suitable options.",
+        "howItWorks": "A dentist or periodontist may gently lift the gum tissue to reach and remove bacteria beneath it. The tissue is then secured back in place; in some cases, uneven areas of damaged bone may also be smoothed.",
+        "id": "pocket-reduction-surgery",
+        "sourceTitle": "Surgical Procedures",
+        "sourceUrl": "https://www.perio.org/for-patients/periodontal-treatments-and-procedures/surgical-procedures/",
+        "summary": "Pocket reduction surgery is a gum procedure that helps reduce deep pockets around teeth affected by gum disease.",
+        "title": "Pocket Reduction Surgery",
+        "whatItIs": "Gum disease can damage the tissue and bone supporting teeth, creating spaces called periodontal pockets where bacteria can collect. The procedure aims to clean these deeper areas and help the gums fit more closely around healthy supporting tissue.",
+        "whatToExpect": "Your dentist will explain the planned procedure and what it involves for you. Healing and results vary from person to person."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "A dental assessment is needed to understand the cause and extent of recession and whether grafting is suitable. The dentist will explain appropriate options for your situation.",
+        "howItWorks": "A dentist places graft material at the area where more gum tissue is needed. The material may come from another area of the mouth; the approach depends on the individual case.",
+        "id": "gum-grafting",
+        "sourceTitle": "Gum grafting procedure — Cambridge University Hospitals NHS Foundation Trust",
+        "sourceUrl": "https://www.cuh.nhs.uk/patient-information/gum-grafting-procedure/",
+        "summary": "Gum grafting can help protect areas affected by receding gums and exposed tooth roots.",
+        "title": "Gum grafting",
+        "whatItIs": "Gum grafting is a procedure that adds soft tissue to an area where the gums have receded. It may help cover exposed roots, strengthen the gum tissue and reduce the risk of further recession.",
+        "whatToExpect": "The dentist will explain the procedure and what healing may involve before treatment. Healing time and experience vary from person to person."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Suitability depends on the tooth, surrounding gums and bone, and your overall dental needs. Your dentist will assess the area and explain the options, including any potential benefits and risks.",
+        "howItWorks": "The dentist reshapes the gum around the tooth to uncover more of its surface; in some cases, a small amount of bone is also reshaped. The area is then allowed to heal before the planned restoration is completed.",
+        "id": "crown-lengthening",
+        "sourceTitle": "Crown lengthening surgery | Cambridge University Hospitals",
+        "sourceUrl": "https://www.cuh.nhs.uk/patient-information/crown-lengthening-surgery/",
+        "summary": "Crown lengthening exposes more of a tooth to help make it easier to restore with a filling or crown.",
+        "title": "Crown Lengthening",
+        "whatItIs": "It is a dental procedure that adjusts the gum, and sometimes the nearby bone, to reveal more of a tooth that sits beneath the gumline. It may be considered when there is not enough visible tooth for a restoration to be placed.",
+        "whatToExpect": "Your dentist will explain the steps and healing process for your case. The gumline may look different as it heals, and the tooth can be temporarily sensitive."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "Whether a graft is suitable depends on an individual assessment of the mouth and overall circumstances. The dentist will explain the options and expected process before treatment.",
+        "howItWorks": "A dentist places grafting material in the area that needs support. The material acts as a framework while the body’s bone grows and heals around it.",
+        "id": "bone-grafting",
+        "sourceTitle": "Dental Bone Graft: Process, Purpose & Healing",
+        "sourceUrl": "https://my.clevelandclinic.org/health/treatments/21727-dental-bone-graft",
+        "summary": "Dental bone grafting adds material to an area of the jaw to help rebuild lost or thin bone.",
+        "title": "Dental Bone Grafting",
+        "whatItIs": "A bone graft is used to increase the volume or density of the jaw where bone is missing or has thinned. It may help support future dental treatment, such as an implant, or repair bone affected by tooth loss or other damage.",
+        "whatToExpect": "The exact steps depend on the location and amount of bone being treated. Healing takes time, and the dentist can explain what to expect for your situation."
+      }
+    },
+    {
+      "files": [],
+      "ok": true,
+      "value": {
+        "considerations": "The right care depends on an individual assessment; not every dental problem needs the same approach. The dentist can explain the options and help determine what is suitable. For serious facial injury, heavy bleeding, or severe swelling that affects breathing, seek emergency medical help.",
+        "howItWorks": "The dentist asks about the symptoms and examines the teeth and mouth. Based on their findings, they explain suitable options and next steps.",
+        "id": "emergency-dental-services",
+        "sourceTitle": "How to find an emergency or urgent NHS dentist appointment",
+        "sourceUrl": "https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/",
+        "summary": "Prompt dental care for sudden pain, injury or another urgent problem affecting your teeth or mouth.",
+        "title": "Emergency Dental Services",
+        "whatItIs": "Emergency dental services assess problems that may need attention sooner than a routine dental visit, such as significant tooth or mouth pain, a dental injury or swelling. The aim is to understand the problem and address the urgent concern.",
+        "whatToExpect": "Expect to describe what has happened and when it began, followed by an assessment. The dentist will discuss what they find and explain the available options."
+      }
+    }
+  ]
+}
